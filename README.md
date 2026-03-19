@@ -1,6 +1,6 @@
 # Hi, I'm Pratham 👋
  
-**AI/ML Engineer in the making.** Passionate about deep learning, physics-informed models, and building things that matter. Currently a 2nd-year BTech CS (Data Science) student at Heritage Institute of Technology, Kolkata.
+**AI/ML Engineer in the making.** Passionate about deep learning, physics-informed models, and building things that matter. Currently a 3rd-year BTech CS (Data Science) student at Heritage Institute of Technology, Kolkata.
  
 - 🔬 Currently exploring **NLP**, **Generative AI**, and **computer vision**
 - 🏗️ Building full-stack AI-powered applications
