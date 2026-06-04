@@ -1,8 +1,8 @@
 # Hi, I'm Pratham 👋
  
-**AI/ML Engineer in the making.** Passionate about deep learning, physics-informed models, and building things that matter. Currently a 3rd-year BTech CS (Data Science) student at Heritage Institute of Technology, Kolkata.
+**AI/ML Engineer in the making.** Passionate about deep learning, AgenticAI, and building things that matter. Currently a 3rd-year BTech CS (Data Science) student at Heritage Institute of Technology, Kolkata.
  
-- 🔬 Currently exploring **NLP**, **Generative AI**, and **computer vision**
+- 🔬 Currently exploring **NLP**, **Generative AI**, and **Agentic AI**
 - 🏗️ Building full-stack AI-powered applications
 - 📫 Reach me at: pratham2037@gmail.com
 - 📄 Here's a bit of my POW: [Resume](https://drive.google.com/file/d/1FCJbZt08jUJCAjlhclPiq2Sm16Ie3gjy/view?usp=sharing)
@@ -37,3 +37,4 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
